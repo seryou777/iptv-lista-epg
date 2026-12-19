@@ -1893,7 +1893,33 @@
   <channel id="5f7790b3ed0c88000720b241">
     <display-name>One Piece</display-name>
   </channel>
-  <channel id="NBA01">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<channel id="NBA01">
     <display-name>NBA 01</display-name>
   </channel>
 <channel id="NBA02">
@@ -1932,6 +1958,34 @@
 <channel id="NBA13">
     <display-name>NBA 13</display-name>
   </channel>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<programme start="20261219000000 -0300" stop="20261219230000 -0300" channel="NBA01"><title lang="es">Portland Trail Blazers vs Charlotte Hornets</title><desc lang="es">sábado, 19 de diciembre, 20:00</desc></programme>
+<programme start="20261219000000 -0300" stop="20261220000000 -0300" channel="NBA02"><title lang="es">Orlando Magic vs Atlanta Hawks</title><desc lang="es">sábado, 19 de diciembre, 21:00</desc></programme>
+<programme start="20261219000000 -0300" stop="20261220010000 -0300" channel="NBA03"><title lang="es">Chicago Bulls vs Dallas Mavericks</title><desc lang="es">sábado, 19 de diciembre, 22:00</desc></programme>
+<programme start="20261219000000 -0300" stop="20261220020000 -0300" channel="NBA04"><title lang="es">Los Angeles Lakers vs Denver Nuggets</title><desc lang="es">sábado, 19 de diciembre, 23:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261220200000 -0300" channel="NBA01"><title lang="es">Washington Wizards vs Brooklyn Nets</title><desc lang="es">domingo, 20 de diciembre, 17:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261220203000 -0300" channel="NBA02"><title lang="es">Houston Rockets vs Toronto Raptors</title><desc lang="es">domingo, 20 de diciembre, 17:30</desc></programme>
+<programme start="20261220000000 -0300" stop="20261220210000 -0300" channel="NBA03"><title lang="es">Phoenix Suns vs Memphis Grizzlies</title><desc lang="es">domingo, 20 de diciembre, 18:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261220230000 -0300" channel="NBA04"><title lang="es">Utah Jazz vs Cleveland Cavaliers</title><desc lang="es">domingo, 20 de diciembre, 20:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261220230000 -0300" channel="NBA05"><title lang="es">Sacramento Kings vs Miami Heat</title><desc lang="es">domingo, 20 de diciembre, 20:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261221000000 -0300" channel="NBA06"><title lang="es">Oklahoma City Thunder vs Atlanta Hawks</title><desc lang="es">domingo, 20 de diciembre, 21:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261221000000 -0300" channel="NBA07"><title lang="es">San Antonio Spurs vs New Orleans Pelicans</title><desc lang="es">domingo, 20 de diciembre, 21:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261221010000 -0300" channel="NBA08"><title lang="es">Detroit Pistons vs Boston Celtics</title><desc lang="es">domingo, 20 de diciembre, 22:00</desc></programme>
+<programme start="20261220000000 -0300" stop="20261221010000 -0300" channel="NBA09"><title lang="es">Golden State Warriors vs Milwaukee Bucks</title><desc lang="es">domingo, 20 de diciembre, 22:00</desc></programme>
+<programme start="20261221000000 -0300" stop="20261221030000 -0300" channel="NBA10"><title lang="es">Indiana Pacers vs Los Angeles Clippers</title><desc lang="es">lunes, 21 de diciembre, 00:00</desc></programme>
 <programme start="20261218000000 -0300" stop="20261219003000 -0300" channel="NBA04"><title lang="es">Cleveland Cavaliers vs Detroit Pistons</title><desc lang="es">viernes, 18 de diciembre, 21:30</desc></programme>
 <programme start="20261218000000 -0300" stop="20261219003000 -0300" channel="NBA06"><title lang="es">Orlando Magic vs Brooklyn Nets</title><desc lang="es">viernes, 18 de diciembre, 21:30</desc></programme>
 <programme start="20261218000000 -0300" stop="20261219010000 -0300" channel="NBA07"><title lang="es">Chicago Bulls vs San Antonio Spurs</title><desc lang="es">viernes, 18 de diciembre, 22:00</desc></programme>
