@@ -39,13 +39,13 @@ https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 http://192.168.1.30:8787/yt-hls/c5n/index.m3u8
 
 #EXTINF:-1 tvg-chno="11" tvg-id="Argentina.12" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgGVyl_vOtRuXVRNlgiEwCog53mKB9q6-W2YT930zVDw&s=10" tvg-name="Argentina|12" group-title="Noticias",AR12
-http://192.168.1.30:8787/ftlly/hls/a12/index.m3u8
+http://192.168.1.30:8787/yt-hls/a12/index.m3u8
 
 #EXTINF:-1 tvg-chno="12" tvg-id="LaNacionPlus.ar@SD" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" tvg-name="LN+" group-title="Noticias",LN+
 http://192.168.1.30:8787/yt-hls/lnplus/index.m3u8
 
 #EXTINF:-1 tvg-chno="13" tvg-id="CronicaTV.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHcronicatv.png?raw=true" tvg-name="Cronica TV" group-title="Noticias",Cronica TV
-http://192.168.1.30:8787/ftlly/hls/cronica/index.m3u8
+http://192.168.1.30:8787/yt-hls/cronica/index.m3u8
 
 #EXTINF:-1 tvg-chno="14" tvg-id="MasPerfil.ar" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbBHlLJCGRtVn7Z8sq3JLIk5zo78gBTFq_b1CkKY07rQ&s=10?raw=true" tvg-name="Perfil" group-title="Noticias",Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
@@ -54,13 +54,13 @@ https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream05/streamPlaylist.m3u8
 
 #EXTINF:-1 tvg-chno="16" tvg-id="RTVE.Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2NrfbtKqCrOJLSTv2Mn3VOPczq1AMGLbzsEr504INlw&s=10" tvg-name="RTVE Noticias" group-title="Noticias",RTVE Noticias
-http://192.168.1.30:8787/ftlly/hls/rtve-noticias/index.m3u8
+http://192.168.1.30:8787/yt-hls/rtve-noticias/index.m3u8
 
 #EXTINF:-1 tvg-chno="17" tvg-id="euronews.es" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2DMFC-tumFPehmV50TTfhT3zOvaRd0SfEDiLKeC0U5w&s=10" tvg-name="Euronews" group-title="Noticias",Euronews
 http://192.168.1.30:8787/ftlly/hls/euronews/index.m3u8
 
 #EXTINF:-1 tvg-chno="18" tvg-id="Noticias.RCN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9d/NoticiasRCN2018.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-name="Noticias RCN" group-title="Noticias",Noticias RCN
-http://192.168.1.30:8787/ftlly/hls/noticias-rcn/index.m3u8
+http://192.168.1.30:8787/yt-hls/noticias-rcn/index.m3u8
 
 # --- Deportes ---
 
@@ -138,13 +138,16 @@ https://pac12-roku-us.amagi.tv/playlist.m3u8
 http://192.168.1.30:8787/pluto/5e98b0447665f200078caded.ts
 
 #EXTINF:-1 tvg-chno="43" tvg-id="64f6163a30ab3300083d870e" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Professional_Fighters_League_Primary_Logo.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original?raw=true" tvg-name="PFL MMA" group-title="Deportes",PFL MMA
-http://192.168.1.30:8787/pluto/64f6163a30ab3300083d870e.ts
+#--- http://192.168.1.30:8787/pluto/64f6163a30ab3300083d870e.ts
+http://192.168.1.30:8787/pluto/aac/64f6163a30ab3300083d870e/index.m3u8
 
 #EXTINF:-1 tvg-chno="44" tvg-id="67a52cd4ec91870008a62164" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/92/UFC_Logo.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original?raw=true" tvg-name="UFC Channel" group-title="Deportes",UFC Channel
-http://192.168.1.30:8787/pluto/67a52cd4ec91870008a62164.ts
+#--- http://192.168.1.30:8787/pluto/67a52cd4ec91870008a62164.ts
+http://192.168.1.30:8787/pluto/aac/67a52cd4ec91870008a62164/index.m3u8
 
 #EXTINF:-1 tvg-chno="45" tvg-id="59b722526996084038c01e1b" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9b/TNA_logo_2024.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-name="TNA Wrestling" group-title="Deportes",TNA Wrestling
-http://192.168.1.30:8787/pluto/59b722526996084038c01e1b.ts
+#--- http://192.168.1.30:8787/pluto/59b722526996084038c01e1b.ts
+http://192.168.1.30:8787/pluto/aac/59b722526996084038c01e1b/index.m3u8
 
 # --- NBA ---
 
@@ -238,7 +241,7 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_6.m3u8?bw
 https://azt-mun.otteravision.com/azt/mun/mun_480p.m3u8
 
 #EXTINF:-1 tvg-chno="70" tvg-id="Canal.RCN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/CanalRCN2023.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-name="Canal RCN" group-title="Entretenimiento",Canal RCN
-http://192.168.1.30:8787/ftlly/hls/canal-rcn/index.m3u8
+http://192.168.1.30:8787/yt-hls/canal-rcn/index.m3u8
 
 #EXTINF:-1 tvg-chno="71" tvg-id="tve.ar" tvg-logo="https://www.meganetfun.com/storage/channel-logos/a8bfDgk27FrQUad7Ptl7nz44PHqFUa91F29ktOhz.jpg" tvg-name="TVE" group-title="Entretenimiento",TVE
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
