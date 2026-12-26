@@ -1919,9 +1919,85 @@
   <channel id="NBA13">
     <display-name>NBA 13</display-name>
   </channel>
-  <programme start="20261226000000 -0300" stop="20261226033000 -0300" channel="NBA05">
-    <title lang="es">Denver Nuggets vs Golden State Warriors</title>
-    <desc lang="es">sábado, 26 de diciembre, 00:30</desc>
+  <programme start="20261226000000 -0300" stop="20261226160000 -0300" channel="NBA01">
+    <title lang="es">Portland Trail Blazers vs Washington Wizards</title>
+    <desc lang="es">sábado, 26 de diciembre, 13:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226203000 -0300" channel="NBA02">
+    <title lang="es">Charlotte Hornets vs Atlanta Hawks</title>
+    <desc lang="es">sábado, 26 de diciembre, 17:30</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226220000 -0300" channel="NBA03">
+    <title lang="es">Indiana Pacers vs Utah Jazz</title>
+    <desc lang="es">sábado, 26 de diciembre, 19:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226230000 -0300" channel="NBA04">
+    <title lang="es">New Orleans Pelicans vs Brooklyn Nets</title>
+    <desc lang="es">sábado, 26 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA05">
+    <title lang="es">Toronto Raptors vs Orlando Magic</title>
+    <desc lang="es">sábado, 26 de diciembre, 21:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA06">
+    <title lang="es">Detroit Pistons vs Chicago Bulls</title>
+    <desc lang="es">sábado, 26 de diciembre, 22:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA07">
+    <title lang="es">Phoenix Suns vs Dallas Mavericks</title>
+    <desc lang="es">sábado, 26 de diciembre, 22:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227203000 -0300" channel="NBA01">
+    <title lang="es">Oklahoma City Thunder vs Houston Rockets</title>
+    <desc lang="es">domingo, 27 de diciembre, 17:30</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA02">
+    <title lang="es">Charlotte Hornets vs Miami Heat</title>
+    <desc lang="es">domingo, 27 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA03">
+    <title lang="es">Brooklyn Nets vs New York Knicks</title>
+    <desc lang="es">domingo, 27 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA04">
+    <title lang="es">Milwaukee Bucks vs Orlando Magic</title>
+    <desc lang="es">domingo, 27 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA05">
+    <title lang="es">Washington Wizards vs Cleveland Cavaliers</title>
+    <desc lang="es">domingo, 27 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA06">
+    <title lang="es">Utah Jazz vs Sacramento Kings</title>
+    <desc lang="es">domingo, 27 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA07">
+    <title lang="es">Portland Trail Blazers vs Detroit Pistons</title>
+    <desc lang="es">domingo, 27 de diciembre, 21:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227033000 -0300" channel="NBA08">
+    <title lang="es">Memphis Grizzlies vs Los Angeles Clippers</title>
+    <desc lang="es">domingo, 27 de diciembre, 00:30</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA09">
+    <title lang="es">Atlanta Hawks vs San Antonio Spurs</title>
+    <desc lang="es">domingo, 27 de diciembre, 21:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA10">
+    <title lang="es">Indiana Pacers vs Denver Nuggets</title>
+    <desc lang="es">domingo, 27 de diciembre, 22:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA11">
+    <title lang="es">Minnesota Timberwolves vs Golden State Warriors</title>
+    <desc lang="es">domingo, 27 de diciembre, 22:30</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA12">
+    <title lang="es">Philadelphia 76ers vs Los Angeles Clippers</title>
+    <desc lang="es">domingo, 27 de diciembre, 23:00</desc>
+  </programme>
+  <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA13">
+    <title lang="es">Memphis Grizzlies vs Los Angeles Lakers</title>
+    <desc lang="es">domingo, 27 de diciembre, 23:00</desc>
   </programme>
   <programme start="20261226030006 +0100" stop="20261226041828 +0100" channel="Red Bull TV">
     <title>El primer descenso de la la montaña K2 con esquís</title>
@@ -47331,5 +47407,33 @@ Disfruta las 24 hs de los mejores shows: Backdoor, Comedy Central Stand Up, Duel
   <programme start="20261226000000 -0300" stop="20261226033000 -0300" channel="NBA205">
     <title lang="es">Denver Nuggets vs Golden State Warriors</title>
     <desc lang="es">sábado, 26 de diciembre, 00:30</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226160000 -0300" channel="NBA201">
+    <title lang="es">Portland Trail Blazers vs Washington Wizards</title>
+    <desc lang="es">sábado, 26 de diciembre, 13:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226203000 -0300" channel="NBA202">
+    <title lang="es">Charlotte Hornets vs Atlanta Hawks</title>
+    <desc lang="es">sábado, 26 de diciembre, 17:30</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226220000 -0300" channel="NBA203">
+    <title lang="es">Indiana Pacers vs Utah Jazz</title>
+    <desc lang="es">sábado, 26 de diciembre, 19:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226230000 -0300" channel="NBA204">
+    <title lang="es">New Orleans Pelicans vs Brooklyn Nets</title>
+    <desc lang="es">sábado, 26 de diciembre, 20:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA205">
+    <title lang="es">Toronto Raptors vs Orlando Magic</title>
+    <desc lang="es">sábado, 26 de diciembre, 21:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA206">
+    <title lang="es">Detroit Pistons vs Chicago Bulls</title>
+    <desc lang="es">sábado, 26 de diciembre, 22:00</desc>
+  </programme>
+  <programme start="20261226000000 -0300" stop="20261226235959 -0300" channel="NBA207">
+    <title lang="es">Phoenix Suns vs Dallas Mavericks</title>
+    <desc lang="es">sábado, 26 de diciembre, 22:00</desc>
   </programme>
 </tv>
