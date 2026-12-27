@@ -1893,6 +1893,39 @@
   
   
   
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <channel id="NBA01">
     <display-name>NBA 01</display-name>
   </channel>
@@ -1933,38 +1966,34 @@
     <display-name>NBA 13</display-name>
   </channel>
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  <programme start="20261227000000 -0300" stop="20261227203000 -0300" channel="NBA01"><title lang="es">Oklahoma City Thunder vs Houston Rockets</title><desc lang="es">domingo, 27 de diciembre, 17:30</desc></programme>
+
+
+
+
+
+
+
+
+
+
+
+
+<programme start="20261227000000 -0300" stop="20261227183000 -0300" channel="NBA01"><title lang="es">Oklahoma City Thunder vs Houston Rockets</title><desc lang="es">domingo, 27 de diciembre, 15:30</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA02"><title lang="es">Charlotte Hornets vs Miami Heat</title><desc lang="es">domingo, 27 de diciembre, 20:00</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA03"><title lang="es">Brooklyn Nets vs New York Knicks</title><desc lang="es">domingo, 27 de diciembre, 20:00</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA04"><title lang="es">Milwaukee Bucks vs Orlando Magic</title><desc lang="es">domingo, 27 de diciembre, 20:00</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA05"><title lang="es">Washington Wizards vs Cleveland Cavaliers</title><desc lang="es">domingo, 27 de diciembre, 20:00</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227230000 -0300" channel="NBA06"><title lang="es">Utah Jazz vs Sacramento Kings</title><desc lang="es">domingo, 27 de diciembre, 20:00</desc></programme>
 <programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA07"><title lang="es">Portland Trail Blazers vs Detroit Pistons</title><desc lang="es">domingo, 27 de diciembre, 21:00</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227033000 -0300" channel="NBA08"><title lang="es">Memphis Grizzlies vs Los Angeles Clippers</title><desc lang="es">domingo, 27 de diciembre, 00:30</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA09"><title lang="es">Atlanta Hawks vs San Antonio Spurs</title><desc lang="es">domingo, 27 de diciembre, 21:00</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA10"><title lang="es">Indiana Pacers vs Denver Nuggets</title><desc lang="es">domingo, 27 de diciembre, 22:00</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA11"><title lang="es">Minnesota Timberwolves vs Golden State Warriors</title><desc lang="es">domingo, 27 de diciembre, 22:30</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA12"><title lang="es">Philadelphia 76ers vs Los Angeles Clippers</title><desc lang="es">domingo, 27 de diciembre, 23:00</desc></programme>
-<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA13"><title lang="es">Memphis Grizzlies vs Los Angeles Lakers</title><desc lang="es">domingo, 27 de diciembre, 23:00</desc></programme>
+<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA08"><title lang="es">Atlanta Hawks vs San Antonio Spurs</title><desc lang="es">domingo, 27 de diciembre, 21:00</desc></programme>
+<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA09"><title lang="es">Indiana Pacers vs Denver Nuggets</title><desc lang="es">domingo, 27 de diciembre, 22:00</desc></programme>
+<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA10"><title lang="es">Minnesota Timberwolves vs Golden State Warriors</title><desc lang="es">domingo, 27 de diciembre, 22:30</desc></programme>
+<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA11"><title lang="es">Philadelphia 76ers vs Los Angeles Clippers</title><desc lang="es">domingo, 27 de diciembre, 23:00</desc></programme>
+<programme start="20261227000000 -0300" stop="20261227235959 -0300" channel="NBA12"><title lang="es">Memphis Grizzlies vs Los Angeles Lakers</title><desc lang="es">domingo, 27 de diciembre, 23:00</desc></programme>
+<programme start="20261228000000 -0300" stop="20261228235959 -0300" channel="NBA01"><title lang="es">New Orleans Pelicans vs Toronto Raptors</title><desc lang="es">lunes, 28 de diciembre, 21:30</desc></programme>
+<programme start="20261228000000 -0300" stop="20261228235959 -0300" channel="NBA02"><title lang="es">Cleveland Cavaliers vs Boston Celtics</title><desc lang="es">lunes, 28 de diciembre, 22:00</desc></programme>
+<programme start="20261228000000 -0300" stop="20261228235959 -0300" channel="NBA03"><title lang="es">Golden State Warriors vs Phoenix Suns</title><desc lang="es">lunes, 28 de diciembre, 23:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229033000 -0300" channel="NBA04"><title lang="es">Minnesota Timberwolves vs Denver Nuggets</title><desc lang="es">martes, 29 de diciembre, 00:30</desc></programme>
 <programme start="20261227035946 +0100" stop="20261227043304 +0100" channel="Red Bull TV">
     <title>Escalada al límite por un nuevo título mundial · S1:E1</title>
     <desc>· Janja Garnbret busca su décimo título mundial de escalada mientras cambia la competición por la roca al aire libre para encontrar nueva motivación y afrontar la presión de volver a ganar.</desc>
