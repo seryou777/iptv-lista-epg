@@ -1893,6 +1893,34 @@
   
   
   
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   <channel id="NBA01">
     <display-name>NBA 01</display-name>
   </channel>
@@ -1933,21 +1961,21 @@
     <display-name>NBA 13</display-name>
   </channel>
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  <programme start="20261230000000 -0300" stop="20261230235959 -0300" channel="NBA01"><title lang="es">New Orleans Pelicans vs Detroit Pistons</title><desc lang="es">miércoles, 30 de diciembre, 21:00</desc></programme>
+
+
+
+
+
+
+
+
+<programme start="20261229000000 -0300" stop="20261229220000 -0300" channel="NBA01"><title lang="es">Chicago Bulls vs Atlanta Hawks</title><desc lang="es">martes, 29 de diciembre, 19:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229235959 -0300" channel="NBA02"><title lang="es">Orlando Magic vs Charlotte Hornets</title><desc lang="es">martes, 29 de diciembre, 21:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229235959 -0300" channel="NBA03"><title lang="es">Los Angeles Clippers vs Indiana Pacers</title><desc lang="es">martes, 29 de diciembre, 21:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229235959 -0300" channel="NBA04"><title lang="es">Miami Heat vs Dallas Mavericks</title><desc lang="es">martes, 29 de diciembre, 22:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229235959 -0300" channel="NBA05"><title lang="es">San Antonio Spurs vs Memphis Grizzlies</title><desc lang="es">martes, 29 de diciembre, 22:00</desc></programme>
+<programme start="20261229000000 -0300" stop="20261229235959 -0300" channel="NBA06"><title lang="es">Milwaukee Bucks vs Oklahoma City Thunder</title><desc lang="es">martes, 29 de diciembre, 22:00</desc></programme>
+<programme start="20261230000000 -0300" stop="20261230235959 -0300" channel="NBA01"><title lang="es">New Orleans Pelicans vs Detroit Pistons</title><desc lang="es">miércoles, 30 de diciembre, 21:00</desc></programme>
 <programme start="20261230000000 -0300" stop="20261230235959 -0300" channel="NBA02"><title lang="es">Washington Wizards vs Toronto Raptors</title><desc lang="es">miércoles, 30 de diciembre, 21:30</desc></programme>
 <programme start="20261230000000 -0300" stop="20261230235959 -0300" channel="NBA03"><title lang="es">Boston Celtics vs Chicago Bulls</title><desc lang="es">miércoles, 30 de diciembre, 22:00</desc></programme>
 <programme start="20261230000000 -0300" stop="20261230235959 -0300" channel="NBA04"><title lang="es">Philadelphia 76ers vs Phoenix Suns</title><desc lang="es">miércoles, 30 de diciembre, 23:00</desc></programme>
