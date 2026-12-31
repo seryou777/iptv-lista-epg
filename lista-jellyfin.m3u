@@ -291,7 +291,8 @@ https://59ec5453559f0.streamlock.net/energytvlatino/smil:VIVALIVETV/chunklist_w6
 https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/chunklist_w235456888.m3u8
 
 #EXTINF:-1 tvg-chno="90" tvg-id="Secretos" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA984/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Entretenimiento",Secretos
-http://192.168.1.30:8787/ftlly/hls/secretos/index.m3u8
+#--- http://192.168.1.30:8787/ftlly/hls/secretos/index.m3u8
+http://192.168.1.30:8787/yt-hls/secretos/index.m3u8
 
 #EXTINF:-1 tvg-chno="91" tvg-id="61a52615cbef2500072876e2" tvg-logo="https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png" group-title="Entretenimiento",Acapulco Shore
 http://192.168.1.30:8787/pluto/61a52615cbef2500072876e2.ts
@@ -544,7 +545,8 @@ http://192.168.1.30:8787/pluto/677d93afe650a700081e5f18.ts
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="166" tvg-id="TG.Espanol" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA914/0-16x9.jpg?width=160&updatedTime=0&dt=Web" tvg-name="TG en Español" group-title="Infantil",TG en Español
-http://192.168.1.30:8787/ftlly/hls/tg-espanol/index.m3u8
+#--- http://192.168.1.30:8787/ftlly/hls/tg-espanol/index.m3u8
+http://192.168.1.30:8787/yt-hls/tg-espanol/index.m3u8
 
 # --- Anime Pluto ---
 
@@ -741,10 +743,12 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 
 #EXTINF:-1 tvg-chno="225" tvg-id="cine-romantico" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA938/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Cine Romantico
-http://192.168.1.30:8787/ftlly/hls/cine-romantico/index.m3u8
+#--- http://192.168.1.30:8787/ftlly/hls/cine-romantico/index.m3u8
+http://192.168.1.30:8787/yt-hls/cine-romantico/index.m3u8
 
 #EXTINF:-1 tvg-chno="226" tvg-id="Mood.De.Temporada" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA969/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Mood De Temporada
-http://192.168.1.30:8787/ftlly/hls/mood-de-temporada/index.m3u8
+#-- http://192.168.1.30:8787/ftlly/hls/mood-de-temporada/index.m3u8
+http://192.168.1.30:8787/yt-hls/mood-temporada/index.m3u8
 
 # --- Cine Pluto ---
 
@@ -820,7 +824,8 @@ https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 
 #EXTINF:-1 tvg-chno="250" tvg-id="E-Play Terror" tvg-logo="https://www.efexus.com.mx/tv/e-play-terror/portada.webp" tvg-name="E-Play Terror" group-title="Cine",E-Play Terror
-http://192.168.1.30:8787/ftlly/hls/eplayterror/index.m3u8
+#--- http://192.168.1.30:8787/ftlly/hls/eplayterror/index.m3u8
+http://192.168.1.30:8787/yt-hls/eplayterror/index.m3u8
 
 #EXTINF:-1 tvg-chno="251" tvg-id="E-Play Classic" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4007-294x165-FFFFFF.jpg" group-title="Cine",E-Play Classic
 https://video02.logicahost.com.br/classic/classic/main_stream.m3u8
@@ -828,7 +833,8 @@ https://video02.logicahost.com.br/classic/classic/main_stream.m3u8
 # --- Adultos ---
 
 #EXTINF:-1 tvg-chno="252" tvg-id="cine-picante" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA880/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Adultos",Cine Picante
-http://192.168.1.30:8787/ftlly/hls/cine-picante/index.m3u8
+#--- http://192.168.1.30:8787/ftlly/hls/cine-picante/index.m3u8
+http://192.168.1.30:8787/yt-hls/cine-picante/index.m3u8
 
 #EXTINF:-1 tvg-chno="253" tvg-id="The Porn Classic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bLyFoYpa6X4aH5dO0w4UtW0p8r_17zmXb7BEHD6rVm50lN7-qjaE7A&s=10?raw=true" tvg-name="Porn Classic" group-title="Adultos",Porn Classic
 http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
