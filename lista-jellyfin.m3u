@@ -291,7 +291,6 @@ https://59ec5453559f0.streamlock.net/energytvlatino/smil:VIVALIVETV/chunklist_w6
 https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/chunklist_w235456888.m3u8
 
 #EXTINF:-1 tvg-chno="90" tvg-id="Secretos" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA984/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Entretenimiento",Secretos
-#--- http://192.168.1.30:8787/ftlly/hls/secretos/index.m3u8
 http://192.168.1.30:8787/yt-hls/secretos/index.m3u8
 
 #EXTINF:-1 tvg-chno="91" tvg-id="61a52615cbef2500072876e2" tvg-logo="https://images.pluto.tv/channels/61a52615cbef2500072876e2/colorLogoPNG_1756972226445.png" group-title="Entretenimiento",Acapulco Shore
@@ -545,7 +544,6 @@ http://192.168.1.30:8787/pluto/677d93afe650a700081e5f18.ts
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="166" tvg-id="TG.Espanol" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA914/0-16x9.jpg?width=160&updatedTime=0&dt=Web" tvg-name="TG en Español" group-title="Infantil",TG en Español
-#--- http://192.168.1.30:8787/ftlly/hls/tg-espanol/index.m3u8
 http://192.168.1.30:8787/yt-hls/tg-espanol/index.m3u8
 
 # --- Anime Pluto ---
@@ -742,138 +740,138 @@ http://45.171.64.30:6060/play/a04n/index.m3u8
 # --- Sirve - http://181.78.211.244:8005/play/a09g/index.m3u8
 https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
 
-#EXTINF:-1 tvg-chno="225" tvg-id="cine-romantico" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA938/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Cine Romantico
-#--- http://192.168.1.30:8787/ftlly/hls/cine-romantico/index.m3u8
+#EXTINF:-1 tvg-chno="225" tvg-id="Canela.TV" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA872/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Cine Canela
+http://192.168.1.30:8787/yt-hls/Canela.TV/index.m3u8
+
+#EXTINF:-1 tvg-chno="226" tvg-id="cine-romantico" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA938/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Cine Romantico
 http://192.168.1.30:8787/yt-hls/cine-romantico/index.m3u8
 
-#EXTINF:-1 tvg-chno="226" tvg-id="Mood.De.Temporada" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA969/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Mood De Temporada
-#-- http://192.168.1.30:8787/ftlly/hls/mood-de-temporada/index.m3u8
+#EXTINF:-1 tvg-chno="227" tvg-id="Mood.De.Temporada" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA969/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Cine",Mood De Temporada
 http://192.168.1.30:8787/yt-hls/mood-temporada/index.m3u8
 
 # --- Cine Pluto ---
 
-#EXTINF:-1 tvg-chno="227" tvg-id="61b793ccf571b80007b7a610" tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="Pluto Cine",AdrenalinaPura TV
+#EXTINF:-1 tvg-chno="228" tvg-id="61b793ccf571b80007b7a610" tvg-logo="https://i.imgur.com/Pvid2iH.png" group-title="Pluto Cine",AdrenalinaPura TV
 http://192.168.1.30:8787/pluto/61b793ccf571b80007b7a610.ts
 
-#EXTINF:-1 tvg-chno="228" tvg-id="5d8d164d92e97a5e107638d2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4eZsNUjez4f4aaHRNwDyp-CR97eqI204l7s7i7pq4V3SXpJQOnoYyYCk&s=10" group-title="Pluto Cine",Cine Adrenalina
+#EXTINF:-1 tvg-chno="229" tvg-id="5d8d164d92e97a5e107638d2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4eZsNUjez4f4aaHRNwDyp-CR97eqI204l7s7i7pq4V3SXpJQOnoYyYCk&s=10" group-title="Pluto Cine",Cine Adrenalina
 http://192.168.1.30:8787/pluto/5d8d164d92e97a5e107638d2.ts
 
-#EXTINF:-1 tvg-chno="229" tvg-id="5dcb62e63d4d8f0009f36881" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png?format=webp&trim=true" group-title="Pluto Cine",Cine Accion
+#EXTINF:-1 tvg-chno="230" tvg-id="5dcb62e63d4d8f0009f36881" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png?format=webp&trim=true" group-title="Pluto Cine",Cine Accion
 http://192.168.1.30:8787/pluto/5dcb62e63d4d8f0009f36881.ts
 
-#EXTINF:-1 tvg-chno="230" tvg-id="5e972a21ad709d00074195ba" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png?format=webp&trim=true" group-title="Pluto Cine",Estrellas de Accion
+#EXTINF:-1 tvg-chno="231" tvg-id="5e972a21ad709d00074195ba" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5e972a21ad709d00074195ba/colorLogoPNG.png?format=webp&trim=true" group-title="Pluto Cine",Estrellas de Accion
 http://192.168.1.30:8787/pluto/5e972a21ad709d00074195ba.ts
 
-#EXTINF:-1 tvg-chno="231" tvg-id="5dcde437229eff00091b6c30" tvg-logo="https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png" group-title="Pluto Cine",Cine Estelar
+#EXTINF:-1 tvg-chno="232" tvg-id="5dcde437229eff00091b6c30" tvg-logo="https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png" group-title="Pluto Cine",Cine Estelar
 http://192.168.1.30:8787/pluto/5dcde437229eff00091b6c30.ts
 
-#EXTINF:-1 tvg-chno="232" tvg-id="5cf968040ab7d8f181e6a68b" tvg-logo="https://i.imgur.com/PdhWTO6.png" tvg-name="Cine Premiere" group-title="Pluto Cine",Cine Premiere
+#EXTINF:-1 tvg-chno="233" tvg-id="5cf968040ab7d8f181e6a68b" tvg-logo="https://i.imgur.com/PdhWTO6.png" tvg-name="Cine Premiere" group-title="Pluto Cine",Cine Premiere
 http://192.168.1.30:8787/pluto/5cf968040ab7d8f181e6a68b.ts
 
-#EXTINF:-1 tvg-chno="233" tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png" group-title="Pluto Cine",Cine Familia
+#EXTINF:-1 tvg-chno="234" tvg-id="5dd6ddb30a1d8a000908ed4c" tvg-logo="https://images.pluto.tv/channels/5f171f032cd22e0007f17f3d/colorLogoPNG_1732045254120.png" group-title="Pluto Cine",Cine Familia
 http://192.168.1.30:8787/pluto/5dd6ddb30a1d8a000908ed4c.ts
 
-#EXTINF:-1 tvg-chno="234" tvg-id="5dcddfcb229eff00091b6bdf" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcddfcb229eff00091b6bdf/colorLogoPNG_1765466087404.png?format=webp&trim=true" group-title="Pluto Cine",Cine Drama
+#EXTINF:-1 tvg-chno="235" tvg-id="5dcddfcb229eff00091b6bdf" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcddfcb229eff00091b6bdf/colorLogoPNG_1765466087404.png?format=webp&trim=true" group-title="Pluto Cine",Cine Drama
 http://192.168.1.30:8787/pluto/5dcddfcb229eff00091b6bdf.ts
 
-#EXTINF:-1 tvg-chno="235" tvg-id="5dd7ea2aeab5230009986735" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="Pluto Cine",Cine Romance
+#EXTINF:-1 tvg-chno="236" tvg-id="5dd7ea2aeab5230009986735" tvg-logo="https://images.pluto.tv/channels/5f171f988ab9780007fa95ea/colorLogoPNG_1771344977802.png" group-title="Pluto Cine",Cine Romance
 http://192.168.1.30:8787/pluto/5dd7ea2aeab5230009986735.ts
 
-#EXTINF:-1 tvg-chno="236" tvg-id="5dcdde78f080d900098550e4" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcdde78f080d900098550e4/colorLogoPNG_1762281945243.png?format=webp&trim=true" group-title="Pluto Cine",Cine Comedia
+#EXTINF:-1 tvg-chno="237" tvg-id="5dcdde78f080d900098550e4" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5dcdde78f080d900098550e4/colorLogoPNG_1762281945243.png?format=webp&trim=true" group-title="Pluto Cine",Cine Comedia
 http://192.168.1.30:8787/pluto/5dcdde78f080d900098550e4.ts
 
-#EXTINF:-1 tvg-chno="237" tvg-id="5f2817d3d7573a00080f9175" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f2817d3d7573a00080f9175/colorLogoPNG.png?format=webp&trim=true" group-title="Pluto Cine",Cine Sci-Fi
+#EXTINF:-1 tvg-chno="238" tvg-id="5f2817d3d7573a00080f9175" tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/channels/5f2817d3d7573a00080f9175/colorLogoPNG.png?format=webp&trim=true" group-title="Pluto Cine",Cine Sci-Fi
 http://192.168.1.30:8787/pluto/5f2817d3d7573a00080f9175.ts
 
-#EXTINF:-1 tvg-chno="238" tvg-id="5ddc4e8bcbb9010009b4e84f" tvg-logo="https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoPNG.png" group-title="Pluto Cine",Cine Suspenso
+#EXTINF:-1 tvg-chno="239" tvg-id="5ddc4e8bcbb9010009b4e84f" tvg-logo="https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoPNG.png" group-title="Pluto Cine",Cine Suspenso
 http://192.168.1.30:8787/pluto/5ddc4e8bcbb9010009b4e84f.ts
 
-#EXTINF:-1 tvg-chno="239" tvg-id="624af40c004f8000079b784d" tvg-logo="https://images.pluto.tv/channels/624af40c004f8000079b784d/colorLogoPNG.png" group-title="Pluto Cine",Cine Crimen
+#EXTINF:-1 tvg-chno="240" tvg-id="624af40c004f8000079b784d" tvg-logo="https://images.pluto.tv/channels/624af40c004f8000079b784d/colorLogoPNG.png" group-title="Pluto Cine",Cine Crimen
 http://192.168.1.30:8787/pluto/624af40c004f8000079b784d.ts
 
-#EXTINF:-1 tvg-chno="240" tvg-id="5dcddf1ed95e740009fef7ab" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="Pluto Cine",Cine Terror
+#EXTINF:-1 tvg-chno="241" tvg-id="5dcddf1ed95e740009fef7ab" tvg-logo="https://images.pluto.tv/channels/5f12111c9e6c2c00078ef3bb/colorLogoPNG.png" group-title="Pluto Cine",Cine Terror
 http://192.168.1.30:8787/pluto/5dcddf1ed95e740009fef7ab.ts
 
-#EXTINF:-1 tvg-chno="241" tvg-id="5d8d180092e97a5e107638d3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLu4rEieI4bOe89jM5X7iAlUulepIswaH8-nsephgqA&s=10" tvg-name="Cine Horror" group-title="Pluto Cine",Cine Horror
+#EXTINF:-1 tvg-chno="242" tvg-id="5d8d180092e97a5e107638d3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLu4rEieI4bOe89jM5X7iAlUulepIswaH8-nsephgqA&s=10" tvg-name="Cine Horror" group-title="Pluto Cine",Cine Horror
 http://192.168.1.30:8787/pluto/5d8d180092e97a5e107638d3.ts
 
-#EXTINF:-1 tvg-chno="242" tvg-id="65786888b228b7000843ad9a" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="Pluto Cine",Cine Zombies
+#EXTINF:-1 tvg-chno="243" tvg-id="65786888b228b7000843ad9a" tvg-logo="https://images.pluto.tv/channels/65786888b228b7000843ad9a/colorLogoPNG.png" group-title="Pluto Cine",Cine Zombies
 http://192.168.1.30:8787/pluto/65786888b228b7000843ad9a.ts
 
-#EXTINF:-1 tvg-chno="243" tvg-id="5cf96b1c4f1ca3f0629f4bf0" tvg-logo="https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/colorLogoPNG.png" tvg-name="Cine En Espanol" group-title="Pluto Cine",Cine En Español
+#EXTINF:-1 tvg-chno="244" tvg-id="5cf96b1c4f1ca3f0629f4bf0" tvg-logo="https://images.pluto.tv/channels/5cf96b1c4f1ca3f0629f4bf0/colorLogoPNG.png" tvg-name="Cine En Espanol" group-title="Pluto Cine",Cine En Español
 http://192.168.1.30:8787/pluto/5cf96b1c4f1ca3f0629f4bf0.ts
 
-#EXTINF:-1 tvg-chno="244" tvg-id="676e7b4a4bd636000819c6a7" tvg-logo="https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png" group-title="Pluto Cine",SensaCine TV
+#EXTINF:-1 tvg-chno="245" tvg-id="676e7b4a4bd636000819c6a7" tvg-logo="https://images.pluto.tv/channels/676e7b4a4bd636000819c6a7/colorLogoPNG_1748957675934.png" group-title="Pluto Cine",SensaCine TV
 http://192.168.1.30:8787/pluto/676e7b4a4bd636000819c6a7.ts
 
 # --- Otros Cines ---
 
-#EXTINF:-1 tvg-chno="245" tvg-id="Cine Friki" tvg-logo="https://i.imgur.com/b3Ospym.png" tvg-name="Cine Friki" group-title="Cine",Cine Friki
+#EXTINF:-1 tvg-chno="246" tvg-id="Cine Friki" tvg-logo="https://i.imgur.com/b3Ospym.png" tvg-name="Cine Friki" group-title="Cine",Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
 
-#EXTINF:-1 tvg-chno="246" tvg-id="My Time Movies 1" tvg-logo="https://ml.globenewswire.com/Resource/Download/99b1354d-8a98-478f-acb1-217f619405b4?size=2" tvg-name="My Time Movies 1" group-title="Cine",My Time Movies 1
+#EXTINF:-1 tvg-chno="247" tvg-id="My Time Movies 1" tvg-logo="https://ml.globenewswire.com/Resource/Download/99b1354d-8a98-478f-acb1-217f619405b4?size=2" tvg-name="My Time Movies 1" group-title="Cine",My Time Movies 1
 https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="247" tvg-id="My Time Movies 2" tvg-logo="https://ml.globenewswire.com/Resource/Download/99b1354d-8a98-478f-acb1-217f619405b4?size=2" tvg-name="My Time Movies 2" group-title="Cine",My Time Movies 2
+#EXTINF:-1 tvg-chno="248" tvg-id="My Time Movies 2" tvg-logo="https://ml.globenewswire.com/Resource/Download/99b1354d-8a98-478f-acb1-217f619405b4?size=2" tvg-name="My Time Movies 2" group-title="Cine",My Time Movies 2
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="248" tvg-name="Xtrema Acción" group-title="Cine",Xtrema Acción
+#EXTINF:-1 tvg-chno="249" tvg-name="Xtrema Acción" group-title="Cine",Xtrema Acción
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="249" tvg-id="Cine Western" tvg-logo="https://i.imgur.com/2UROzSc.png" tvg-name="Cine Western" group-title="Cine",Cine Western
+#EXTINF:-1 tvg-chno="250" tvg-id="Cine Western" tvg-logo="https://i.imgur.com/2UROzSc.png" tvg-name="Cine Western" group-title="Cine",Cine Western
 https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 
-#EXTINF:-1 tvg-chno="250" tvg-id="E-Play Terror" tvg-logo="https://www.efexus.com.mx/tv/e-play-terror/portada.webp" tvg-name="E-Play Terror" group-title="Cine",E-Play Terror
+#EXTINF:-1 tvg-chno="251" tvg-id="E-Play Terror" tvg-logo="https://www.efexus.com.mx/tv/e-play-terror/portada.webp" tvg-name="E-Play Terror" group-title="Cine",E-Play Terror
 #--- http://192.168.1.30:8787/ftlly/hls/eplayterror/index.m3u8
 http://192.168.1.30:8787/yt-hls/eplayterror/index.m3u8
 
-#EXTINF:-1 tvg-chno="251" tvg-id="E-Play Classic" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4007-294x165-FFFFFF.jpg" group-title="Cine",E-Play Classic
+#EXTINF:-1 tvg-chno="252" tvg-id="E-Play Classic" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/4007-294x165-FFFFFF.jpg" group-title="Cine",E-Play Classic
 https://video02.logicahost.com.br/classic/classic/main_stream.m3u8
 
 # --- Adultos ---
 
-#EXTINF:-1 tvg-chno="252" tvg-id="cine-picante" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA880/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Adultos",Cine Picante
-#--- http://192.168.1.30:8787/ftlly/hls/cine-picante/index.m3u8
+#EXTINF:-1 tvg-chno="253" tvg-id="cine-picante" tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA880/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Adultos",Cine Picante
 http://192.168.1.30:8787/yt-hls/cine-picante/index.m3u8
 
-#EXTINF:-1 tvg-chno="253" tvg-id="The Porn Classic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bLyFoYpa6X4aH5dO0w4UtW0p8r_17zmXb7BEHD6rVm50lN7-qjaE7A&s=10?raw=true" tvg-name="Porn Classic" group-title="Adultos",Porn Classic
+#EXTINF:-1 tvg-chno="254" tvg-id="The Porn Classic" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bLyFoYpa6X4aH5dO0w4UtW0p8r_17zmXb7BEHD6rVm50lN7-qjaE7A&s=10?raw=true" tvg-name="Porn Classic" group-title="Adultos",Porn Classic
 http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="254" tvg-id="digital-desire" tvg-logo="https://raw.githubusercontent.com/seryou777/IPTV-Argentina-Full/main/Deseo%20en%20ne%C3%B3n%20p%C3%BArpura.png" group-title="Adultos",Desire
+#EXTINF:-1 tvg-chno="255" tvg-id="digital-desire" tvg-logo="https://raw.githubusercontent.com/seryou777/IPTV-Argentina-Full/main/Deseo%20en%20ne%C3%B3n%20p%C3%BArpura.png" group-title="Adultos",Desire
 #EXTVLCOPT:http-user-agent=Wink
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="255" tvg-id="brazzers-tv-europe" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kiXlhkYz6zemmn-aNUd5WZHV2kD6bGxGbVTJPbwB&s?raw=true" group-title="Adultos",Brazzers TV Europe
+#EXTINF:-1 tvg-chno="256" tvg-id="brazzers-tv-europe" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kiXlhkYz6zemmn-aNUd5WZHV2kD6bGxGbVTJPbwB&s?raw=true" group-title="Adultos",Brazzers TV Europe
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="256" tvg-id="dorcel" tvg-logo="https://redlight.tv/Newredlight/wp-content/uploads/2021/08/dorcel-tv-1024x200.png" group-title="Adultos",Dorcel TV
+#EXTINF:-1 tvg-chno="257" tvg-id="dorcel" tvg-logo="https://redlight.tv/Newredlight/wp-content/uploads/2021/08/dorcel-tv-1024x200.png" group-title="Adultos",Dorcel TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="257" tvg-id="eroxxxhd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl9JYmBuIabOr7YLjtm0ESiI16VSZnw0m3Z7loCbfO2A&s=10" group-title="Adultos",Eroxxx HD
+#EXTINF:-1 tvg-chno="258" tvg-id="eroxxxhd" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl9JYmBuIabOr7YLjtm0ESiI16VSZnw0m3Z7loCbfO2A&s=10" group-title="Adultos",Eroxxx HD
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="258" tvg-id="erox" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcP4e12M59oZlhLIAnZCDuWlto3GcpLdxEn9e5o82KA&s" group-title="Adultos",Erox HD
+#EXTINF:-1 tvg-chno="259" tvg-id="erox" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThcP4e12M59oZlhLIAnZCDuWlto3GcpLdxEn9e5o82KA&s" group-title="Adultos",Erox HD
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="259" tvg-id="extasy tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1WaeoTuEEfvpixPg1P7ZNnop1RikV6Nz_zn9PrwNJW1cYz_NMdd71ERqK&s=10?raw=true" group-title="Adultos",Extasy TV
+#EXTINF:-1 tvg-chno="260" tvg-id="extasy tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1WaeoTuEEfvpixPg1P7ZNnop1RikV6Nz_zn9PrwNJW1cYz_NMdd71ERqK&s=10?raw=true" group-title="Adultos",Extasy TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="260" tvg-id="babes-tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8wJ7DHQPtw2Dn8z0B93OB5z8n4j3YIVviCGB4M7jaFHNACJTSAPVQ0-qW&s=10" group-title="Adultos",Babes TV
+#EXTINF:-1 tvg-chno="261" tvg-id="babes-tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8wJ7DHQPtw2Dn8z0B93OB5z8n4j3YIVviCGB4M7jaFHNACJTSAPVQ0-qW&s=10" group-title="Adultos",Babes TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="261" tvg-logo="https://cdn.imgbin.com/11/19/7/imgbin-leo-tv-television-show-logo-streaming-media-melissa-leo-9EZxhhjHw4zQkkcBD6aiRE8G7.jpg" group-title="Adultos",Leo TV
+#EXTINF:-1 tvg-chno="262" tvg-logo="https://cdn.imgbin.com/11/19/7/imgbin-leo-tv-television-show-logo-streaming-media-melissa-leo-9EZxhhjHw4zQkkcBD6aiRE8G7.jpg" group-title="Adultos",Leo TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="262" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="Adultos", Reality Kings TV
+#EXTINF:-1 tvg-chno="263" tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" group-title="Adultos", Reality Kings TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-chno="263" tvg-logo="https://iptvx.one/picons/passionxxx.png" tvg-id="passionxxx" group-title="Adultos",PassionXXX
+#EXTINF:-1 tvg-chno="264" tvg-logo="https://iptvx.one/picons/passionxxx.png" tvg-id="passionxxx" group-title="Adultos",PassionXXX
 http://192.168.1.30:8787/hls/universal/canale9/index.m3u8
