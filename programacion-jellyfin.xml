@@ -1893,7 +1893,20 @@
   
   
   
-  <channel id="NBA01">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<channel id="NBA01">
     <display-name>NBA 01</display-name>
   </channel>
 <channel id="NBA02">
@@ -1932,12 +1945,12 @@
 <channel id="NBA13">
     <display-name>NBA 13</display-name>
   </channel>
-<programme start="20270101000000 -0300" stop="20270101200000 -0300" channel="NBA01"><title lang="es">San Antonio Spurs vs Washington Wizards</title><desc lang="es">viernes, 1 de enero, 17:00</desc></programme>
-<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA02"><title lang="es">Orlando Magic vs Detroit Pistons</title><desc lang="es">viernes, 1 de enero, 21:30</desc></programme>
-<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA03"><title lang="es">Los Angeles Clippers vs Toronto Raptors</title><desc lang="es">viernes, 1 de enero, 21:30</desc></programme>
-<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA04"><title lang="es">Philadelphia 76ers vs Milwaukee Bucks</title><desc lang="es">viernes, 1 de enero, 22:00</desc></programme>
-<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA05"><title lang="es">Dallas Mavericks vs Houston Rockets</title><desc lang="es">viernes, 1 de enero, 22:30</desc></programme>
-<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA06"><title lang="es">Boston Celtics vs Utah Jazz</title><desc lang="es">viernes, 1 de enero, 23:30</desc></programme>
+
+
+
+
+
+
 <channel id="NBA201">
     <display-name>NBA 01</display-name>
   </channel>
@@ -1977,7 +1990,13 @@
   <channel id="NBA213">
     <display-name>NBA 13</display-name>
   </channel>
-  <programme start="20270101032100 +0100" stop="20270101040400 +0100" channel="Canal.AXN.(Argentina).ar">
+  <programme start="20270101000000 -0300" stop="20270101200000 -0300" channel="NBA01"><title lang="es">San Antonio Spurs vs Washington Wizards</title><desc lang="es">viernes, 1 de enero, 17:00</desc></programme>
+<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA02"><title lang="es">Orlando Magic vs Detroit Pistons</title><desc lang="es">viernes, 1 de enero, 21:30</desc></programme>
+<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA03"><title lang="es">Los Angeles Clippers vs Toronto Raptors</title><desc lang="es">viernes, 1 de enero, 21:30</desc></programme>
+<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA04"><title lang="es">Philadelphia 76ers vs Milwaukee Bucks</title><desc lang="es">viernes, 1 de enero, 22:00</desc></programme>
+<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA05"><title lang="es">Dallas Mavericks vs Houston Rockets</title><desc lang="es">viernes, 1 de enero, 22:30</desc></programme>
+<programme start="20270101000000 -0300" stop="20270101235959 -0300" channel="NBA06"><title lang="es">Boston Celtics vs Utah Jazz</title><desc lang="es">viernes, 1 de enero, 23:30</desc></programme>
+<programme start="20270101032100 +0100" stop="20270101040400 +0100" channel="Canal.AXN.(Argentina).ar">
     <title>Navy: Investigación criminal T20 E18 · Juegos mentales</title>
     <desc>Series,Acción | 2022 | +12 | *6.2/10
 · El equipo profundiza en la investigación de una teniente de la Marina acusada de intentar asesinar a su marido, pero que no recuerda el ataque.
